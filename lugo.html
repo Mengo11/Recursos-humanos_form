@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="lugo.css">
+    <title>Recursos Humanos | Gestión de Talento</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span>🏢 **HR Solutions**</span>
+        </div>
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#vacantes">Vacantes</a>
+            <a href="#contacto">Contacto</a>
+            <div class="buscador">
+                <input type="search" placeholder="Buscar...">
+                <button>🔍</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="banner">
+            <h1>Descubre tu Próximo Desafío Profesional</h1>
+            <p>Forma parte de nuestro equipo de talento.</p>
+            <button class="btn-principal">Ver Ofertas</button>
+        </div>
+
+        <section class="carrusel-placeholder">
+            <h2>Nuestros Valores y Cultura</h2>
+            <div class="carrusel-item">Innovación</div>
+            <div class="carrusel-item">Integridad</div>
+            <div class="carrusel-item">Crecimiento</div>
+        </section>
+
+        <section id="formulario-rrhh" class="contenedor-formulario">
+            <h2>Formulario de Postulación de Recursos Humanos</h2>
+            <form action="/submit-postulacion" method="POST" id="formRRHH">
+                <fieldset>
+                    <legend>Datos Personales</legend>
+                    <div class="grupo-campo">
+                        <label for="nombre">Nombre y Apellido</label>
+                        <input type="text" id="nombre" name="nombre_apellido" required>
+                    </div>
+                    <div class="grupo-campo medio">
+                        <label for="dni">DNI</label>
+                        <input type="text" id="dni" name="dni" required>
+                    </div>
+                    <div class="grupo-campo medio">
+                        <label for="cuil">CUIL</label>
+                        <input type="text" id="cuil" name="cuil" required>
+                    </div>
+                    <div class="grupo-campo medio">
+                        <label for="nacimiento">Fecha de Nacimiento</label>
+                        <input type="date" id="nacimiento" name="fecha_nacimiento" required>
+                    </div>
+                    <div class="grupo-campo medio">
+                        <label for="civil">Estado Civil</label>
+                        <select id="civil" name="estado_civil">
+                            <option value="soltero">Soltero/a</option>
+                            <option value="casado">Casado/a</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="grupo-campo medio">
+                        <label for="nacionalidad">Nacionalidad</label>
+                        <input type="text" id="nacionalidad" name="nacionalidad" required>
+                    </div>
+                    <div class="grupo-campo medio">
+                        <label for="telefono">Tel/Cel</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="grupo-campo">
+                        <label for="mail">Email</label>
+                        <input type="email" id="mail" name="email" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Estudios Cursados</legend>
+                    <div class="estudio">
+                        <label>Secundario:</label>
+                        <input type="text" placeholder="Lugar" name="sec_lugar">
+                        <input type="number" placeholder="Año" name="sec_anio">
+                    </div>
+                    <div class="estudio">
+                        <label>Terciario:</label>
+                        <input type="text" placeholder="Lugar" name="ter_lugar">
+                        <input type="number" placeholder="Año" name="ter_anio">
+                    </div>
+                    <div class="estudio">
+                        <label>Universidad:</label>
+                        <input type="text" placeholder="Lugar" name="uni_lugar">
+                        <input type="number" placeholder="Año" name="uni_anio">
+                    </div>
+                    <div class="estudio">
+                        <label>Posgrado:</label>
+                        <input type="text" placeholder="Lugar" name="pos_lugar">
+                        <input type="number" placeholder="Año" name="pos_anio">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Otros Estudios y Conocimientos</legend>
+                    <div class="conocimientos">
+                        <label>Habilidades:</label>
+                        <div class="checkbox-grupo">
+                            <label><input type="checkbox" name="office"> Office Mátic</label>
+                            <label><input type="checkbox" name="idioma"> Idioma</label>
+                            <label><input type="checkbox" name="programacion"> Programación</label>
+                            <label><input type="checkbox" name="coaching"> Coaching</label>
+                            <label><input type="checkbox" name="marketing"> Marketing</label>
+                            <label><input type="checkbox" name="sistemas"> Sistemas</label>
+                            <label><input type="checkbox" name="seguridad"> Seg. Informática</label>
+                            <label><input type="checkbox" name="diseno"> Diseño Gráfico</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Experiencia y Expectativas</legend>
+                    <div class="grupo-campo">
+                        <label for="experiencia">Experiencia Laboral (últimos 3 empleos)</label>
+                        <textarea id="experiencia" name="experiencia_laboral" rows="4" placeholder="Detalle su experiencia más relevante."></textarea>
+                    </div>
+                    <div class="grupo-campo">
+                        <label for="expectativa">Expectativa de Logro</label>
+                        <textarea id="expectativa" name="expectativa_logro" rows="3" placeholder="¿Qué espera conseguir profesionalmente?"></textarea>
+                    </div>
+                    <div class="grupo-campo">
+                        <label for="disponibilidad">Tiempo Disponible (Jornada)</label>
+                        <input type="text" id="disponibilidad" name="tiempo_disponible" placeholder="Ej: Full-time, Part-time, 4 horas.">
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn-submit">Enviar Postulación</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="suscripcion">
+            <span>📧 Suscríbete a nuestro newsletter</span>
+            <input type="email" placeholder="Tu email...">
+            <button class="btn-secundario">Suscribir</button>
+        </div>
+        <div class="redes-sociales">
+            <span>Síguenos:</span>
+            <a href="#" class="logo-red">in</a>
+            <a href="#" class="logo-red">t</a>
+        </div>
+        <p>© 2025 HR Solutions. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

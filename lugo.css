@@ -1,0 +1,342 @@
+/* Variables de Colores */
+:root {
+    --negro: #1a1a1a;
+    --gris-oscuro: #333;
+    --azul-principal: #007bff; /* Azul vibrante para destacar */
+    --bordo-secundario: #800020; /* Bordo para botones o secciones especiales */
+    --verde-confirmacion: #28a745; /* Verde para confirmaciones o éxito */
+    --fondo-claro: #f4f4f9;
+    --texto-claro: #fff;
+    --texto-oscuro: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: var(--fondo-claro);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+/* ------------------ ENCABEZADO Y MENÚ ------------------ */
+.header {
+    background-color: var(--negro);
+    color: var(--texto-claro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    flex-wrap: wrap; /* Para responsive */
+}
+
+.logo span {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--azul-principal);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.menu a {
+    color: var(--texto-claro);
+    text-decoration: none;
+    padding: 10px 15px;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: var(--gris-oscuro);
+    border-radius: 5px;
+}
+
+.buscador {
+    display: flex;
+}
+
+.buscador input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.buscador button {
+    padding: 8px 12px;
+    background-color: var(--azul-principal);
+    color: var(--texto-claro);
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+/* ------------------ BANNER Y BOTONES ------------------ */
+.banner {
+    background-color: var(--gris-oscuro);
+    color: var(--texto-claro);
+    text-align: center;
+    padding: 80px 20px;
+    margin-bottom: 20px;
+}
+
+.banner h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.btn-principal {
+    background-color: var(--bordo-secundario);
+    color: var(--texto-claro);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+.btn-principal:hover {
+    background-color: #a00030;
+}
+
+/* ------------------ CARRUSEL (Placeholder) ------------------ */
+.carrusel-placeholder {
+    padding: 20px 5%;
+    text-align: center;
+    background-color: var(--texto-claro);
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.carrusel-item {
+    display: inline-block;
+    background-color: var(--azul-principal);
+    color: var(--texto-claro);
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+/* ------------------ FORMULARIO ------------------ */
+.contenedor-formulario {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: var(--texto-claro);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.contenedor-formulario h2 {
+    color: var(--azul-principal);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+legend {
+    color: var(--bordo-secundario);
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.grupo-campo {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="tel"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+/* Estilos para el campo de estudios y conocimientos */
+.estudio {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.estudio label {
+    flex-basis: 120px;
+    margin-bottom: 0;
+}
+
+.estudio input {
+    flex-grow: 1;
+}
+
+.conocimientos {
+    margin-top: 15px;
+}
+
+.checkbox-grupo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.checkbox-grupo label {
+    display: inline-flex;
+    align-items: center;
+    font-weight: normal;
+}
+
+.checkbox-grupo input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: var(--verde-confirmacion);
+    color: var(--texto-claro);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+.btn-submit:hover {
+    background-color: #1e7e34;
+}
+
+/* ------------------ PIE DE PÁGINA ------------------ */
+.footer {
+    background-color: var(--negro);
+    color: var(--texto-claro);
+    padding: 20px 5%;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.suscripcion, .redes-sociales {
+    margin-bottom: 15px;
+}
+
+.suscripcion input {
+    padding: 8px;
+    border-radius: 4px 0 0 4px;
+    border: none;
+    width: 200px;
+}
+
+.btn-secundario {
+    background-color: var(--azul-principal);
+    color: var(--texto-claro);
+    padding: 8px 15px;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.logo-red {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 5px 10px;
+    background-color: var(--gris-oscuro);
+    color: var(--texto-claro);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* ------------------ RESPONSIVE DESIGN (Media Queries) ------------------ */
+
+/* Tablet y Móviles */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .menu {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+        align-items: stretch;
+    }
+
+    .menu a {
+        display: block;
+        margin-bottom: 5px;
+        text-align: center;
+    }
+
+    .buscador {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .buscador input {
+        flex-grow: 1;
+    }
+
+    .banner h1 {
+        font-size: 2em;
+    }
+
+    .grupo-campo.medio {
+        width: 100%;
+    }
+
+    .estudio {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .estudio input {
+        width: 100%;
+    }
+
+    .suscripcion input {
+        width: 60%;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    .contenedor-formulario {
+        padding: 15px;
+    }
+
+    .checkbox-grupo {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
